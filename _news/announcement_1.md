@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-ICLR [oral](https://arxiv.org/pdf/2410.04887) with Arthur Jacot, Zihan Wang and Marco Mondelli on end-to-end emergence of neural collapse in regularized MLPs. 
+Worked for [G-research](https://www.gresearch.com/) as a summer ML research intern. 

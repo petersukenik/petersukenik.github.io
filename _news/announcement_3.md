@@ -5,4 +5,5 @@ inline: true
 related_posts: false
 ---
 
-Worked for [G-research](https://www.gresearch.com/) as a summer ML research intern. 
+Worked for [XTX Markets - XTY Labs](https://www.xtxmarkets.com/) as a summer ML research intern. 
+

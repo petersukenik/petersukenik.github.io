@@ -1,6 +1,15 @@
 {
   "work": [
     {
+      "name": "XTX Markets - XTY Labs",
+      "position": "ML research intern",
+      "url": "https://www.xtxmarkets.com/",
+      "startDate": "2026-06-29",
+      "endDate": "2026-09-18",
+      "summary": "Development and analysis of custom deep learning models in the continual learning / test-time adaptation regime.",
+      "highlights": ["Highly competitive. Only 5 interns yearly.", "State-of-the-art models and real-world data.", "Collaborated with senior full-time employees.", "Positive internship feedback."]
+    },
+    {
       "name": "G-research",
       "position": "ML research summer intern",
       "url": "https://www.gresearch.com/",

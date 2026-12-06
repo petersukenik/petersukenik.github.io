@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-New [preprint](https://arxiv.org/abs/2505.15239) on end-to-end optimality of neural collapse in regularized ResNets and transformers. 
+New [NeurIPS26 paper](https://arxiv.org/abs/2605.08453) on attention sinks and diagonal attetion as attention switch as oversmoothing prevention mechanisms. 
